@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,900;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  
+  --color-lunar-950: #050505;
+  --color-lunar-900: #0a0a0a;
+  --color-lunar-800: #1a1a1a;
+  --color-lunar-700: #2a2a2a;
+  --color-lunar-100: #f5f5f5;
+  --color-lunar-accent: #f27d26; /* Glowing Orange/Sunset */
+}
+
+@layer base {
+  body {
+    @apply bg-lunar-950 text-lunar-100 font-sans antialiased;
+  }
+}
+
+.glass {
+  @apply backdrop-blur-xl bg-white/5 border border-white/10;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-b from-white to-white/40;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Moon",
+  "description": "A premium food delivery experience with lunar precision. Discover top restaurants, track your cravings, and enjoy stellar service.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
